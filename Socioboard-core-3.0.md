@@ -1,6 +1,6 @@
 Welcome to the Socioboard-Core-3.0 wiki!
 
-![Socioboard](http://i.imgur.com/aKbFCOy.png "Your Open-source Social Media Dashboard")
+﻿![Socioboard](http://i.imgur.com/aKbFCOy.png "Your Open-source Social Media Dashboard")
 ==========
 **Socioboard** is world’s first open source social technology enabler and first open source product company from India. We build social technology which helps businesses and brands to better understand social media and harness its real power.
 Our vision is to provide easy to use tools to businesses and brands which covers 360 degree use cases when it comes to Social Media.
@@ -200,10 +200,6 @@ Now Everything is ready you can start project.
 
 ![](http://i.imgur.com/CRtFmke.png)
 
-In home page you have option for download socioboard chrome plugin.
-
-![](http://i.imgur.com/wqWQp09.png)
-
 after login you can see some modules feature as shown below ......
 
 Dashboard:
@@ -231,12 +227,6 @@ Schedule message:
 Discovery:
 
 ![](http://i.imgur.com/7jPqa7h.png)
-
-Automate Rss Feeds
-
-Build your content 
-
-![](http://i.imgur.com/JJ7tB7j.png)
 
 Report:
 
