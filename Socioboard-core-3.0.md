@@ -200,11 +200,15 @@ Now Everything is ready you can start project.
 
 ![](http://i.imgur.com/CRtFmke.png)
 
+In home page you have option for download socioboard chrome plugin.
+
+![](http://i.imgur.com/wqWQp09.png)
+
 after login you can see some modules feature as shown below ......
 
 Dashboard:
 
-![](http://i.imgur.com/VhP3x36.png)
+![](http://i.imgur.com/gAOCzvL.png)
 
 Compose message:
 
@@ -225,6 +229,10 @@ Discovery:
 Report:
 
 ![](http://i.imgur.com/6vqkBRK.png)
+
+http://i.imgur.com/GMy9yH1.png
+
+Home page
 
 ![](http://i.imgur.com/onT0cUf.png)
 
