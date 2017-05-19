@@ -232,8 +232,9 @@ Discovery:
 
 ![](http://i.imgur.com/7jPqa7h.png)
 
-Automate Rss feeds
-Build your content using keywords
+Automate Rss Feeds
+
+Build your content 
 
 ![](http://i.imgur.com/JJ7tB7j.png)
 
