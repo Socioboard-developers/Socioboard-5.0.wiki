@@ -232,7 +232,7 @@ Report:
 
 ![](http://i.imgur.com/GMy9yH1.png)
 
-![](http://i.imgur.com/GMyrqFO.png)
+![](http://i.imgur.com/0JbSDoy.png)
 
 ![](http://i.imgur.com/6vqkBRK.png)
 
