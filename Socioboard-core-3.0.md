@@ -232,6 +232,10 @@ Discovery:
 
 ![](http://i.imgur.com/7jPqa7h.png)
 
+Automate Rss feeds
+
+![](http://i.imgur.com/JJ7tB7j.png)
+
 Report:
 
 Facebook report:
