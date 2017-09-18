@@ -1,0 +1,644 @@
+=Socioboard=
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.27==
+==== Release Sept 18, 2017====
+
+* Twitter feeds email text issue fixed
+* Socioqueue image error issue fixed
+* Youtube channel multi add account fixed
+* Same linkedin page adding account fixed
+* In dashboard instagram ligo issue fixed
+* Schedule updates emails getting issues fixed
+* Google analytics add account page while account adding check box issue fixed
+* Compose message refresh textbox and attachment issue fixed
+* Sent messages image display issue fixed
+* Feeds comments special characters send issue fixed
+* Video file displaying in socioqueue issue fixed
+* Team invitation mail socioboard logo issue fixed
+* Instagram account adding error issue fixed
+* Linked in and company page image scheduling issue fixed
+* In email settings page team text issue fixed
+* Discovery and smart search text processing by enter issue fixed
+* In compose profiles linkedincompany page profile pic issue fixed
+* Resocio text issue fixed
+* Linked in Profile multi adding issue fixed
+* Socioboard referral text issue fixed
+* Sidebar suggetions ui issue fixed
+* Social signin bug fixed
+* Facebook page recent data issue fixed
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.27.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.26==
+==== Release Sept 05, 2017====
+
+* Fixed video posting issue for facebook
+* Fixed calender issue
+* Fixed pricing page sinup issue
+* Fixed phone number isuue for singup model
+* Fixed redirect to page from Social profiles
+* Changed Compose message model
+* Fixed social profiles icon issue for compose message in Firefox
+* Fixed Image library total space issue
+* Fixed Image library upload image issue
+* Change compose model for content Rss feeds
+* Change compose model for BoardMe one click
+* Change compose model for Resocio in feeds
+* Fixed Upload only Image in Image library
+* Restrict content studio as per plan
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.26.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.25==
+==== Release Aug 28, 2017====
+
+* Implement referral program
+* Implement e wallet
+* Implement image library
+* Implement shareathon queue in content studio module
+* Fixed some content studio bugs
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.25.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.24==
+==== Release Aug 21, 2017====
+
+* Added content studio new features:
+* Added shareathon features in mostshared
+* Made changes in content studio ui
+* Feeds auto refresh implemented in all modules
+* In twitter user can report spam feature implemented
+* Fix twitter feeds url issue
+* Upload video issue fix
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.24.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.23==
+==== Release Aug 16, 2017====
+
+* Youtube account adding isssue
+* Phone number code with country name implemented
+* Schedule modal ui issue fixed
+* added new content studio module
+* added trending content features in same module
+* added most shared features in same module
+* Automate Rss Feeds Issue fixed
+* add Quick topics implementation in conetnt studio
+* add Trending Content ui and functionality and new implementation
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.23.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.22==
+==== Release Aug 07, 2017====
+
+* Implemented link shortening restriction by plans
+* Implemented block followers in twitter api
+* Implemented whitelist followers in twitter api
+* Implemented keyword follow in twitter api
+* Implemented relationship status in twitter api
+* Implemented twitter mutualfans  feature in api
+* Implemented twitter recent follower list name feature in api
+* Implemented on twitter user fans details feature in api
+* Implemented on twitter user friends data feature in api
+* Sign page email text box issue fixed
+* Sign up page text box label issue fixed
+* Group data loading issue fixed
+* UI in socioboard layout issue fixed
+* Twitter reports header text issue fixed
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.22.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.21==
+==== Release July 31, 2017====
+
+* Settings icon on click homepage dashboard coming issue fixed
+* Dashboard Linked in profile name issue fixed
+* Dashboard Pinterest profile title issue fixed
+* Dashboard add profiles google analytics accounts popup coming again and again issue fixed
+* After delete all profiles unable to login "Some thing went wrong" alertify issue fixed
+* Instagram Feeds filter and sorting ui changes
+* Linkedin Profile email issue fixed
+* Agency premium accounts content issue fixed
+* Inbox message notification task creating issue fixed
+* Get in touch refresh issue and image extension issue fixed
+* Groups invite team member modal open issue fixed
+* More number of groups showing issue fixed
+* Twitter account again and again adding issue fixed
+* Smart inbox notification task creating issue fixed
+* Added webhook for facebook page feeds
+* Added reconnect features for facebook
+* Solve issue for added by other user facebook account
+* Fixed linkedin profile issue
+* Add admin, leave team and delete team functionality in group
+* Changes in dashboard
+* Adding installation tool kit file.
+* Shareathons ui changes.
+* Pinterest feed bugs fixes.
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.21.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.20==
+==== Release July 24, 2017====
+
+* Get In Touch Implemented
+* After linkedin page selector closes again it will show after comeback from anathor module issue fixed
+* After connect with FB pages box closes again it will show after comeback from anathor module issue fixed
+* Last RSS queue is not get deleted issue fixed
+* Mytask comments sending issue fixed
+* Mytask send comments starting with # tags changes message issue fixed
+* Linked company page feeds task assign issue fixed
+* Next line comment in youtube feeds issue fixed
+* Dashboard login something went wrong issue fixed
+* dashboard loading issue fixed.
+* facebook and instagram feed loading issue fixed.
+* sharethon issue fixed.
+* Thumbnail of the compose messages of linked in accounts and company pages image issue fixed
+* Draft message edit text box issue fixed
+* Draft message edit value '#' character issue fixed
+* Linked in pages connect even after check box is unselected issue fixed
+* multiple special character comment in my task issue fixed
+* Dashboard pinterest profile name issue fixed
+* Update email which one already associated with socioboard account issue fixed
+* After youtube channels adding confirmation page opens the page close issue fixed
+* Youtube channel added repeatedly in same socioboard account issue fixed
+* Get in touch subject space issue fixed
+* Get in touch help mail message sending user issue fixed
+* changes in linkdin profile issue
+* content tag issue in rss news
+* ui changes in sign in model
+* changes in compose message
+* compose message issue linkdin design feeds and facebook feeds
+* fix all module resocio problem
+* Fixed ads offer issue
+* Some changes in UI
+* More ads options in always free plan
+* Changes for group restriction
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.20.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.19==
+==== Release July 17, 2017====
+
+* Instagram sorting implemented
+* Download page the header text trim issue fixed
+* Pinterest feeds sidebar tab is not visible appropriately issue fixed
+* After task completed the task has gone and after again after refresh task incomplete issue fixed
+* Youtube custom reports channel statistics position issue fixed
+* Adding the same google analytics account again its adding issue fixed
+* Linkedin profile name is coming top of profile issue fixed
+* Upgrade plan next to Free Basic plan downgrade issue fixed
+* Youtube feeds ui issue fixed
+* Twitter feeds tweets task assign issue fixed
+* Google plus location is showing wrong place in profils issue fixed
+* Lengthy message is not scheduling issue fixed
+* After disconnect internet message issue fixed
+* Email notification issue fixed
+* Twitter My feeds New feeds section task assign textbox null issue fixed
+* Title of pinterest profile is not coming issue fixed
+* Google plus and facebook feeds compose not working for facebook profiles issue fixed
+* fixed group issue
+* fixed twitter feeds ui issue
+* fixed and changes in re* socio minior bug
+* changes in facebook feeds and task issue
+* fixed gpluse compose message issue
+* add twitter max like comment feature in feeds
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.19.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.18==
+==== Release July 10, 2017====
+
+* Report submodules are invisible sometimes issue fixed
+* Feeds inside submodules hidden issue fixed
+* Socioqueue after delete all schedule messages check box issue fixed
+* After cancel the popup in socioqueue the cancel button issue fixed
+* Dashboard compose message chech all issue fixed
+* Facebook group post and Linkedin group post 1 click profiles checkbox issue fixed
+* Link shortening setting temporary used issue fixed
+* Pinterest accpunt profile name is not coming in profiles issue fixed
+* Socioboard download plugin arrow mark opening bar issue fixed
+* Agency page text is not visible exactly issue fixed
+* Youtube custom reports in sidebar is not visible appropriately sometimes issue fixed
+* Changes in dashoboard for pintrest profile issue
+* changes in profile page
+* Introduce new feature cancel plan in billing
+* More detail for current plan
+* Redirect to post in report
+* More detail in twitter feeds report
+* Introduce new daywise scheduling
+* Changes in all reports module
+* Add facebook feeds new feature for max like least count,max comment ,least comment shorting
+* Resocio issue solved in all feeds
+* Add a facebook Page issue solved
+* Landing page company career ui issue
+* facebook and twitter video posting implementation.
+* changes in datascheduler for video posting.
+* modification in billing section for invoice download.
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.18.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.17==
+==== Release July 03, 2017====
+
+* Can find current plan detail
+* Can leave accout any time
+* As per plan you shold get limited features
+* Changed pricing details
+* Can follow and like us on twiter and facebook
+* New design options
+* Can show only 3 profiles on dashboard
+* Changed all plans
+* Feeds filter feature implemented
+* Facebook feeds filter ui issue for text visibility fixed
+* Filter changed feeds not opening ux issue fixed
+* Pininterest profile name web title issue fixed
+* pinterest bug fixes
+* Url shortner feature implemented
+* Fixed the bug for social signin
+* Made changes in google plus data services for content feeds
+* facebook page feeds data services for like comment count
+* changes in twitter feeds
+* Twitterfeeds data services for like comment count
+* Add new feature Re-socio in twitter and facebook
+* Worked on facebook page add isssue
+* Add like n comment share details in G+
+* Solved youtube feeds error issue
+* Solved smart search issue
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.17.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.16==
+==== Release June 27, 2017====
+
+* Introduce new option UI
+* Any time disable your account
+* Can find out your current plan details and upgrade plan
+* Introduce offer option in menu
+* Introduce apps option in menu
+* Restrict user for basic plan
+* New help option in menu
+* Introduce new email setting
+* Introduce new change password option
+* New feature in feeds like and comment count in  facebook
+* New feature in feeds like and comment count in  Twitter
+* New feature in feeds like and comment count in  gplus
+* Chrome extentions issue fixed
+* Linkdin feeds issue fixed
+* Verifications issue in email fixed
+* Socioboard youtube report video list images thumbnails size issue fixed
+* Socioboard landing page enterprise download issue fixed
+* Instagram reports loading issue fixed
+* Sent message list default dot issue fixed
+* Facebook feeds task assign null acception issue fixed
+* Page shareathon and Group shareathon edit model text issue fixed
+* Profiles linked in account and page name title issue fixed
+* Smart inbox notification is meesages not showing issue fixed
+* Inbox message notification showing blank page issue fixed
+* Implemented schedule messages updates
+* Implemented socioqueue multiple select option operations
+* Updated UI for subscription to email notification
+* Pinterest api implementation.
+* Two - step login implementation.
+* Unlimited session integration.
+* This is a list of devices that have used your account within the past 2 weeks. If there are any sessions you do not recognize, click the "Revoke" button to log them out
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.16.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.15==
+==== Release June 12, 2017====
+
+* Fixed issues for better performance
+* Introduce new dashboard look
+* Introduce Linked account features
+* Introduce LinkedIn Company page feeds
+* Made changes in dashboard
+* Made changes for Incoming message count
+* Made changes for FanPage count
+* Made changes for Twitter Follower count
+* Made changes for Outgoing message count
+* Added webhook for facebook pages feeds.
+* emogi not coming properly on dashbard compose message
+* Groups -> Create New Group -> While creating new Groups, G-analytics icon issue fixed
+* Dashboard Message inbox message textbox issue fixed
+* Dashboard->Add your social profile->text issue fixed
+* Dashboard -> Instagram -> Update the new Instagram logo
+* User and group ->Accepted Team member -> While moving cursor over user name ,here showing false name
+* User and group ->Accepted Team member ->Profile image is not in a proper way
+* Dashboard -> Add your social profile -> while adding social profile, the warning messages should come in error type
+* Settings -> PASSWORD -> While Changing the password button text should be Save Changes
+* Dashboard here check G-plus acc in Social Profiles click on delete, text issue fixed
+* Dashboard-->Automate Rss Feeds-->Custom Rss Feeds > compose > profile name issue fixed
+* Go to messages>sent messages a default message is coming everytime
+* Settings -> Profile Settings -> User Name -> Not taking the existing Username and Showing message like Profile updated successfully.
+* Dashboard-->My Feeds-->YouTube-->comments-->large comments showing issue fixed
+* Dashboard -> Add Your Social Profile -> While Adding Profiles Swap the Page Buttons should be in correct place
+* My Feeds -> YouTube -> Upload Video -> While uploading video it is taking Space as input to the Title and uploading video in YouTube Successfully, Where it is not possible in YouTube.
+* Dashboard-->message-->my Task it will open the my task page, add loader there fro user friendly purpose
+* Dashboard-->Message-->My Task it will go to the my task page, it is coming blank if no task is present, notify there for user friendly purpose
+* Dashboard-->my feeds-->Twitter-->task-->special characters are not saving in task
+* Dashboard-->Message-->My Task it will go to the My Task page here chose one task and Delete, message issue fixed
+* Dashboard-->social Profiles-->G-Analytics-->chose the respective account and click on delete, warning message issue fixed
+* Publishing -> SocioQueue -> Edit -> "Its accepting the blank message, getting saved and posting blank without any message in profiles
+* Dashboard >ADD your social profile >While adding Google analytics ,in popup showing page >It should be account instead of page.
+* While sign up email suggestion is showing in mobile tab issue fixed
+* My Feeds - > Twitter and Instagram -> Task -> Letters are getting overridden issue (solved)
+* Publishing -> Socioqueue -> Showing same icons for both FB profile and FB Pages issue (solved)
+* Instagram and twetter feees issue(solved)
+* Groups -> Invite New Team Members -> After filling the fields First name, Last name, Email and Clicking on Add button, for next input the fields must be empty issue (solved)
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.15.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.14==
+==== Release June 7, 2017====
+
+* Fixed twitter feeds task issue
+* Fixed FB icon issue for creating group
+* Fixed training page cursor issue
+* Fixed socioqueue fb account and page icon issue
+* Change UI for feeds
+* Fixed youtube report UI issue
+* Fixed dashboard add profile UI issue
+* Fixed change password warning message UI issue
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.14.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.13==
+==== Release May 15, 2017====
+
+* While creating new Groups, G-analytics icon is not showing for G-analytics profile solved
+* Profile Settings set the profile pic as .PNG(image) extension it will not allowed solved
+* Message-->My Task it will go to the my task page make sure no task is present
+* Publishing--->schedule Message it will go to the schedule message br issue
+* Facebook comments box opening issue
+* Schedule message with past dates issue
+* Feeds>youtubefeeds>comments loading takes time
+* User And Group youtube profile icon issue
+* Issue in Profile Settings Letters are getting Overriding
+* Youtube uploading title validation issue
+* Datascheduler and data service modifications
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.13.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.12==
+==== Release May 3, 2017====
+
+* Solved minor bugs
+* Improvement in dashboard module
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.12.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.11==
+==== Release May 1, 2017====
+
+* Solved in email button click issue
+* Solved issue in deleting profile in group sharethon
+* Solved issue in deleting profile in page sharethon
+* Fixed profile setting password issue
+* Correct the spell in group and page sharethon
+* Changes for schedule message
+* Changes for delete message from queue
+* Changes for forget password issue
+* Changes for change password issue
+* Changes for posting time issue in calender
+* In my task after deleting a task, its showing Wrong message, check this screen shot for better under standing.
+* Go to the dashboard--->Board meit will go to the BOARD ME page check in Board-me list Facebook icon is there remove that
+* Dashboard-->message-->inbox message-->inbox message notification page in there filter section remove all Facebook page profiles
+* Go to Dashboard-->Board me-->CREATE A BOARD then it will go to the Board Me page in that Board me Name text field fill the name which is equal to 20
+* Message -> My Task -> Ok Button not working.
+* Message -> Smart Inbox -> While creating a task - Assign Task TO, Here the User name is not getting updated, after changing the User names in settings.
+* Dashboard-->compose It will open the compose popup in there the text field of message without filling anything compost should show error
+* Publishing -> Socio Queue -> Profile picture and logos of "Sent From" and "Network" lists are showing same
+* GO to Dashboard —>My Feeds-->Twitter»feeds task assigned text box issue
+* Go to Dashboard-->compose it will open the compose popup then without filling any field click on send.
+* When we clicking on show comment in first video and then check comments on second video meanwhile merged
+* Completed the task comments in youtube feeds takes time it should load instantly
+* My feeds >Youtube > Unable to send special characters in comments
+* Changes in rss Content Feeds section and modification in rssdataservices for same.
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.11.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.10==
+==== Release Apr 17, 2017====
+
+* Bug fixes of automated RSS and group shareathon.
+* Data services and data scheduler modifications.
+* Report changes for public pages.
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.10.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.9==
+==== Release Mar 27, 2017====
+
+* Schduled repeatation issue fixed
+* Rss news taking more time to load data fixed
+* Image not coming while schdule and composing rss news
+* Added socioboard chrome plug in home page.
+* Icon issue in dashboard fixed
+* Link shareathon implementation.
+* Rss feed data services modification for custome posting.
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.9.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.8==
+==== Release Mar 27, 2017====
+
+* Made changes in rss contents feeds
+* Update data services for contents feeds
+* Data scheduler issue fixed
+* Schedule message date time issue fixed
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.8.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.7==
+==== Release Mar 21, 2017====
+
+* Added custom rss feeds.
+* Added content feeds in rss.
+* Solve bug repetition of message in schduled.
+* Solve bug in compose for draft message.
+* Solve the bug for posted rss feeds.
+* Solved link expire issue for forget password
+* Implemented social icons for compose message and sechdule message
+* Solved scroll bar issue in dashboard
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.7.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.6==
+==== Release Mar 14, 2017====
+
+* Custom graph for paid users in admin panel
+* Custom graph for unpaid users in admin panel
+* Added new features: custom rss feeds
+* Solved bugs in schduled message
+* Solved bugs in compose message :draft
+* Solved bugs in facebook group post(ui)
+* Changes in facebookgrouppost
+* Changes in linkedingrouppost
+* Changes in error message for Expired users
+* Changes for link expired after first attempt in forget password
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.6.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.5==
+==== Release Mar 6, 2017====
+
+* Issue Socioboard-->Discovery-->Facebook Page Post-->When we are clicking in user name then socioboard page is displaying
+* Discovery-->Facebook Page Post compose message issue
+* Issue Socioboard-->Discover-->FB Group post and Linkedin Group Post-->Composed Message is not working.
+* Add search option for searching facebook and linked in group post
+* Solved issue if user close search window the search option is not opening again, add a option for that
+* Issue Socioboard-->Discovery-->Linkedin Page Post —>When we are clicking in user name then socioboard page is displaying
+* Bug Compose > After writing the message when we trying to place the emoji ,it should not be placed at the pointing area
+* Admin manage user button disable feature
+* Change copyright year in socioboard
+* Worked on schedule message repetation message task of drup up type
+* Admin panel for custom mail reports tab implemented
+* Implement page change option in admin panel
+* Implement smiley option in compose message module
+* Issue Socioboard-->Discovery-->Linkedin Group Post-->Details is not coming properly
+* Issue on compose message sending
+* Issue Socioboard-->Discovery-->Facebook Group Post-->Details is not coming properly
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.5.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.4==
+==== Release Feb 27, 2017====
+
+* Added emoji new features in compose message
+* Socioboard-->Setting-->When first time setting page is opening then Password page is also showing
+* Worked on dashboard "Oops no account" message issue if there is no account added in socioboard profile
+* Fixed add show less button, that should show only after user click on show more and show more button should hide after user click on it
+* Add tab for elastic mail details and get reports
+* Add details in admin panel dashboard to retrieve total users
+* Add loader in admin panel dashboard for if it take time to load data from database.
+* Refresh after every delete
+* Profile setting added different areas between profile pic and about me
+* Deleting issue in social profile in dashboard
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.4.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.3==
+==== Release Feb 20, 2017====
+
+* In message module when first time my task page is opening then image is showing small
+* Task dashboard loading issue if there is no accounts in socioboard
+* Compose, Select images should take single image, user can able to select only one image to post
+* Add loader in reports, RSS, posing of comment, using inbox message
+* Change all the error messages in socioboard by coordinate with ravi sir
+* Fixed issue the no account message is comming sometimes even if the profiles are there
+* Add loading circle in socioqueue, sent message,boardme,inside boardme and in inbox message notification if it take time to fetch data
+* Inbox message notification removed conversation arrow, its making lot of confusions sometimes
+* Inbox message notification taking so delay to fetch actual message
+* Fixed issue in inbox message notification conversation window, the message is not sending smoothly after clicking enter
+* Fixed issue in all tabs of message module, date hover issue in every messages inbox, smart inbox and sent messages
+* Fixed deleting issue in dashboard social profile issue
+* Showing wrong message, Twitter account was added in any other group
+* Fixed issue in facebook page report
+* Fixed issue in group report
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.3.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.2==
+==== Release Feb 13, 2017====
+
+* Changes for adding new social profile in other group
+* Add features for reports
+* Add featuresin instagram reports
+* Add featuresin twitter reports
+* Add featuresfor group reports
+* Add admin panel Loaders in all tabs
+* Add loading circle in socioqueue, sent message
+* Add Load option for boardme,inside boardme and in inbox message notification if it take time to fetch data
+* Accounts payment status showing paid in admin side, it should be unpaid if user signup as free account
+* Laod more option for smart inbox notification
+* Changes for instagram comment in feeds
+* Sign in page error msg
+* Loader in dashboard
+* Modify all the error messages in Socioboard
+* Platinum sign in issue in pricing page
+* Changes for instagram media in report
+* Changes in get twitter follwer and follwing pagination part
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.2.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.1==
+==== Release Feb 6, 2017====
+
+* Changes for Comment issue in instagram reports
+* Changes for total number of follower count
+* Changes for changes for all instagram feeds
+* Admin panel Loader
+* Inbox message/sent message/smart inbox ">if it take time to fetch data, please add wait circle in there so user can get to know something is going in background
+* Loading Loadmore for fb feeds
+* Loading Loadmore for Twitter feeds and tweets
+* Loading Loadmore for instagram and google plus
+* Pricing load more issue...it takes more time to load prices
+* If zoom in browser then the ui changed issue fixed
+* Changes for google login image
+* Add loader in dashboard
+* Change error message in signup
+* Forgot password issue
+* Email verification issue restore issue
+* Changes for forget password if account is deactive
+* Compose message and schedule message issue for fanpage
+* Twitter profile image thatchange are not reflecting in dash board
+* Facebook group post>symbols are coming in facebook group post and same sysmbols are reflecting in scheduling message.
+* Facebook group post compose message
+* Upgrade plan profile adding bugs.
+* Select all option in compose section.
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.1.zip Source code (zip)]
