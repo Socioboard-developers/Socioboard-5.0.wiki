@@ -1,6 +1,19 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.29==
+==== Release Oct 09, 2017====
+
+* facebook login bugs fixed.
+* made changes in content studio module.
+* pinterest feed issue.
+* fixed logout issue.
+* fixed discovery issue
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.29.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.28==
 ==== Release Oct 03, 2017====
 
