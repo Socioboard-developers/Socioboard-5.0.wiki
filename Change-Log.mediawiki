@@ -1,6 +1,38 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.30==
+==== Release Oct 24, 2017====
+
+* In history socioboard icon user implemented
+* In referral share code profile pict null issue fixed
+* LiknedInPage feeds old comments stored issue fixed
+* Profile settings mobile number issue fixed
+* Access password social sign in text issue fixed
+* Email verification text issue fixed
+* Dashboard compose check all issue fixed
+* Facebook feeds load more comments sending issue fixed
+* Content studio Most Shared loading issue fixed
+* Message implemented for null history
+* Rss feeds and board me image issue fixed
+* Google plus filter album issue fixed
+* Facebook feeds loading issue all fixed
+* Default profile pic for new users implemented
+* Twitter inbox direct messages ui issue fixed
+* Separate linked page filter implemented in history 
+* Loader implemented in draft 
+* Change new UI in instagram feeds module 
+* Password validtaion change in signin page
+* Fixed compose message issue in content feeds module
+* Changes made in content studio data services for youtube duplication data issue
+* Changes design for checkbox in content studio
+* Delete feature added in content shareathon queue
+* Bug fixed for daywise schedule
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/releases/tag/v3.0.30 Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.29==
 ==== Release Oct 09, 2017====
 
