@@ -1,6 +1,26 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.31==
+==== Release Oct 30, 2017====
+
+* Mentions in twitter members feature implemented
+* Drafts message loading issue fixed
+* Schedule message check ox issue fixed
+* Schedule and compose messages profile name issue fixed
+* Board me compose post issue fixed
+* Plan restriction change for twitter engagement
+* Do not follow feature implemented for twitter
+* Made changes in content studio funtionality
+* Made changes in content studio design
+* solved bug for content studio module
+* changes in content sharathon feed in content studio
+* solved issue for scheduled message
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.31.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.30==
 ==== Release Oct 24, 2017====
 
