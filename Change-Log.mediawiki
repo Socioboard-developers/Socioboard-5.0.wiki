@@ -12,7 +12,7 @@
 * Fix like count issue in facebook feeds 
 * Facebook feeds load time issue fixed 
 * Gplus load more function implement
-* Unfollowe module minor bug fixed
+* Unfollower module minor bug fixed
 * UI issue in sidebar fixed
 * Added share feeds from one facebook to another social media(twitter,linkedin)
 
