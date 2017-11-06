@@ -1,6 +1,25 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.32==
+==== Release Nov 06, 2017====
+
+* Conversation members for twitter features implemented
+* Changes new ui group post module facebook and linkedin
+* Pininterests pin loading issue fixed
+* Youtube feeds comments ui issue fixed
+* Feeds and content feeds loading time fixed
+* Fix like count issue in facebook feeds 
+* Facebook feeds load time issue fixed 
+* Gplus load more function implement
+* Unfollowe module minor bug fixed
+* UI issue in sidebar fixed
+* Added share feeds from one facebook to another social media(twitter,linkedin)
+
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.32.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.31==
 ==== Release Oct 30, 2017====
 
