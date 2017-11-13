@@ -1,6 +1,25 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.33==
+==== Release Nov 13, 2017====
+
+* Post now in schedule message issue fixed
+* Board me ui changes for buttons
+* FB pages posting in the schedule message issue fixed
+* Report module date format issue fixed
+* Custom reports filters and button issue fixed
+* Profile setting dropify image text issue fixed
+* Change new ui of linked-in and Facebook group post
+* Fix dashboard ui and slow load issue 
+* Fix slow load issue in all feeds module 
+* Fix twitter fetch tweet issue
+* Added new features of sharing from Facebook to other social media like twitter , linked-in.
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.33.zip Source code (zip)]
+
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.32==
 ==== Release Nov 06, 2017====
 
