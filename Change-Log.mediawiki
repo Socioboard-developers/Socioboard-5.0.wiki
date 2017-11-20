@@ -1,6 +1,30 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.34==
+==== Release Nov 20, 2017====
+
+* Mail issue for schedule message fixed
+* Board me delete board issue fixed
+* Plans text issue fixed
+* Twitter api socioboard logo issue fixed
+* Check box issue in schedule message post now issue fixed
+* Board list button issue fixed
+* Twitter reports and instagram reports date format issue fixed
+* Linked in post and feed issue fixed
+* Dashboard profile UI issue fixed
+* Feed limit issue for facebook api fixed
+* UI issue for FAQ page fixed
+* Social sign in message issue fixed
+* Message issue for 2 step login fixed
+* Icon UI issue in dashboard fixed
+* Linkedin feeds ui change
+* Facebook Refill the message issue fixed
+* Removed mobile no. in signup model
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.34.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.33==
 ==== Release Nov 13, 2017====
 
