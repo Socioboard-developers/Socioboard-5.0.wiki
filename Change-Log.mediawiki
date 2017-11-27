@@ -16,7 +16,7 @@
 * Facebook post comments issue fixed
 * Linkedin posts comments showing issue fixed
 * Dashboard profiles UI issue fixed for Facebook
-* landing page UI issue fixed for mobile number
+* Landing page UI issue fixed for mobile number
 * Comments sending issue fixed in linkedin
 * Linkedin profile pic issue fixed
 ==== Downloads====
