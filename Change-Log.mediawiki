@@ -4,23 +4,21 @@
 ==Socioboard 3.0.35==
 ==== Release Nov 27, 2017====
 
-* Mail issue for schedule message fixed
-* Board me delete board issue fixed
-* Plans text issue fixed
-* Twitter api socioboard logo issue fixed
-* Check box issue in schedule message post now issue fixed
-* Board list button issue fixed
-* Twitter reports and instagram reports date format issue fixed
-* Linked in post and feed issue fixed
-* Dashboard profile UI issue fixed
-* Feed limit issue for facebook api fixed
-* UI issue for FAQ page fixed
-* Social sign in message issue fixed
-* Message issue for 2 step login fixed
-* Icon UI issue in dashboard fixed
-* Linkedin feeds ui change
-* Facebook Refill the message issue fixed
-* Removed mobile no. in signup model
+* Twitter analytics null data issue fixed in new teams
+* Twitter inbox null data issue fixed in new accounts
+* Team new user invitation issue fixed
+* Mail redirect for confirmation issue fixed
+* Fixed issues in Youtube comments dataservices
+* Youtube videos data issue fixed
+* Linked in page post issue fixed
+* In My task module mark as complete and delete task text issue fixed
+* All Notifications list show issue fixed
+* Facebook post comments issue fixed
+* Linkedin posts comments showing issue fixed
+* Dashboard profiles UI issue fixed for Facebook
+* landing page UI issue fixed for mobile number
+* Comments sending issue fixed in linkedin
+* Linkedin profile pic issue fixed
 ==== Downloads====
 [https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.35.zip Source code (zip)]
 
