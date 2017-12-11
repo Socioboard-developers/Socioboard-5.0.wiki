@@ -2,6 +2,32 @@
 
 [[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.35==
+==== Release Dec 11, 2017====
+
+* Add Instagram video feature in feeds able to see video post
+* UI issue fixed in dashboard and profile model
+* Changes in privacy policy
+* Fixed issue updating Facebook user feeds in data services for Facebook
+* Fixed issue for automate rss feeds data queue details
+* Fixed issue in trending keyword data search
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.37.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.35==
+==== Release Dec 04, 2017====
+
+* Implement profile module new search profile function
+* Google analytics add profile issue (fixed)
+* Changes in twitter data services
+* YouTube module changes
+* Board me module issue (fixed)
+* Facebook page comment module changes
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.36.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.35==
 ==== Release Nov 27, 2017====
 
 * Twitter analytics null data issue fixed in new teams
