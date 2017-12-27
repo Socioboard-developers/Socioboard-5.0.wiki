@@ -1,6 +1,36 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.39==
+==== Release Dec 27, 2017====
+
+* Added video features in instagram
+* Added search features in instagram feeds
+* Changes in UI for instagram feeds
+* Fixed bug in facebook report module
+* Fixed bug for privacy policy for facebook
+* Fixed bug for prefilling issue for facebook
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.39.zip Source code (zip)]
+
+=Socioboard=
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.38==
+==== Release Dec 18, 2017====
+
+* Implement video in Instagram feeds
+* Fixed Report bugs for Facebook page
+* Implement delete feeds features for Instagram and twitter
+* solved privacy policy issue for Facebook
+* Instagram comments issue solved
+* Instagram like unlike features
+* To update latest feeds for twitter custom feeds data services
+* Implement Instagram user details in Instagram feed
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.38.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.37==
 ==== Release Dec 11, 2017====
 
