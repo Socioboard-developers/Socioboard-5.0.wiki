@@ -13,8 +13,6 @@
 ==== Downloads====
 [https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.39.zip Source code (zip)]
 
-=Socioboard=
-
 [[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.38==
 ==== Release Dec 18, 2017====
