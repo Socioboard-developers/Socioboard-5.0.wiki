@@ -12,7 +12,7 @@
 * Fixed bugs for notification .
 * Changes in  search features for Instagram
 ==== Downloads====
-[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.39.zip Source code (zip)]
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.40.zip Source code (zip)]
 
 
 [[https://i.imgur.com/jvQfyeb.png]]
