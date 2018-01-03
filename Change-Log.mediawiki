@@ -1,6 +1,21 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.40==
+==== Release Jan 03, 2018====
+
+* Added reconnect features when user change the password for Facebook
+* Changes in facebook report module
+* Fixed bugs for report
+* Fixed bugs for latest data in twitter feeds
+* Changes in UI for notification.
+* Fixed bugs for notification .
+* Changes in  search features for Instagram
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.39.zip Source code (zip)]
+
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.39==
 ==== Release Dec 27, 2017====
 
