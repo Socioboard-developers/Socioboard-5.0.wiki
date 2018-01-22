@@ -1,6 +1,26 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.42==
+==== Release Jan 22, 2018====
+* Youtube inbox review issue fixed
+* Implemented services for youtube groups update
+* Landing page UI bugs fixed
+* Youtube feeds null data exception issue fixed
+* Deleted board not adding issue fixed
+* Notification update issue fixed
+* Board me delete button opening issue fixed
+* Fixed group report for twitter details
+* Fixed instagram loading issue 
+* Fixed discovery module search issue 
+* Fixed instagram filter issue 
+* Fixed google plus feeds issue
+* Fixed checkall profiles issue in share feeds
+* Fixed compose message issue in feeds
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.42.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.41==
 ==== Release Jan 09, 2018====
 * Added groups YouTube new features.
