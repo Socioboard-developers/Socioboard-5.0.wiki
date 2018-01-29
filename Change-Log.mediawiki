@@ -1,6 +1,19 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.43==
+==== Release Jan 29, 2018====
+* Googleplus feeds dropdown opening issue fixed
+* Sidebar youtube inbox details issue fixed
+* Fixed check all issue 
+* Fixed issue recent data not getting in instagram feeds
+* Fixed issue for feeds date wise not getting  
+* Fixed instagram filter issue
+* Fixed google feeds filter issues
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.43.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.42==
 ==== Release Jan 22, 2018====
 * Youtube inbox review issue fixed
