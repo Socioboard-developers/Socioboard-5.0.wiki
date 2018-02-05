@@ -1,6 +1,19 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.44==
+==== Release Feb 05, 2018====
+* Fixed compose issue in linkedin group post
+* Fixed sign in issue for facebook
+* Fixed webhook issue for facebook page 
+* Fixed facebook page data update issue.
+* Fixed facebook page report data issue .
+* Fixed boardme data reloading issue.
+* Fixed youtube custom report analytics overview ui issue
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.44.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.43==
 ==== Release Jan 29, 2018====
 * Googleplus feeds dropdown opening issue fixed
