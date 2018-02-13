@@ -1,6 +1,20 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.45==
+==== Release Feb 13, 2018====
+* Fixed password validation issue in signin page 
+* Fixed Gplus filter feeds issue
+* Fixed facebook page name report issue
+* Fixed compose text message issue in linkedin post
+* Fixed interval issue in content studio feeds
+* Fixed compose text message issue in fbpost
+* Fixed posting old data in twitter from facebook page
+* Fixed mail text issue
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.45.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.44==
 ==== Release Feb 05, 2018====
 * Fixed compose issue in linkedin group post
