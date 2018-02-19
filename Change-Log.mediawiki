@@ -1,6 +1,28 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.46==
+==== Release Feb 19, 2018====
+* Fixed shareathon issue.
+* Fixed google analytics report issue.
+* Fixed discovery group post scheduler issue.
+* Fixed payment issue.
+* Fixed twitter feeds issue.
+* Fixed dasboard ui issue.
+* Fixed sorting issue in trending module
+* Fixed facebook group post image and message issue
+* Fixed linkedin group post image and message issue
+* Fixed logout session and session time out issue 
+* Fixed Boardme One click issue 
+* Fixed Edit Shareathon edit issue
+* Fixed google analytics report ui issue
+* Fixed draft message not saving in queue issue
+* Fixed pinterest feeds issue 
+* Fixed Two step login issue
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.46.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.45==
 ==== Release Feb 13, 2018====
 * Fixed password validation issue in signin page 
