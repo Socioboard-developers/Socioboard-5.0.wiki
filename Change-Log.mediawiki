@@ -1,6 +1,26 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.47==
+==== Release Feb 27, 2018====
+* fixed webhook share message not showing issue
+* fixed logout seesion issue 
+* fixed image load issue for boardme feeds
+* fixed image load issue for facebook group post
+* fixed image load issue for linkedin group post
+* fixed image load issue for Automate Rss module 
+* fixed edit message in socioqueue module
+* fixed edit message in daywiseschedule module
+* fixed design issue for register mail
+* fixed profile image not coming in history module
+* fixed mail setting issue while register  
+* fixed delete feed issue in rss news content module 
+* fixed ui for facebook page report 
+* fixed ui issue for home page
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.47.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.46==
 ==== Release Feb 19, 2018====
 * Fixed shareathon issue.
