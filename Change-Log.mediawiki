@@ -1,6 +1,20 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.48==
+==== Release Mar 06, 2018====
+* fixed content feeds delete issue.
+* fixed image not load issue in boardme feeds
+* fixed facebook feeds issue
+* fixed image issue for fb grp post feed
+* fixed image load issue for linkedin grp post feed
+* fixed compose issue for first selected profile 
+* fixed schedule issue for first selected profile
+* fixed socioqueue feeds profile image issue   
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.48.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.47==
 ==== Release Feb 27, 2018====
 * fixed webhook share message not showing issue
