@@ -1,6 +1,21 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.49==
+==== Release Mar 26, 2018====
+* fixed instagram feeds filter issue
+* fiexd facebook page report name issue
+* change signup page ui 
+* fixed payment issue(paypal)
+* fixed boardme boards language issue 
+* fixed upgrade plan twitter engagement issue
+* fixed after login back button logout issue
+* change ui for engagement
+* fixed value not taking in daywiseschedule issue
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.49.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.48==
 ==== Release Mar 06, 2018====
 * fixed content feeds delete issue.
