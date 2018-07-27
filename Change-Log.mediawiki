@@ -1,6 +1,29 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.51==
+==== Release July 27, 2018====
+* Free plan date issue fixed
+* Facebook account delete validation fixed
+* New UI updated in facebook feeds
+* Team remove issue fixed
+* Password validation issue fixed in signup page
+* Added terms ans conditions viewpage for project
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.51.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.50==
+==== Release May 01, 2018====
+* Fixed duplicate feeds issue in Rss Feeds
+* Fixed facebook page feeds not updating issue
+* Fixed facebook account feeds not updating issue
+* Added notification for facebook changes
+* Added new features for xml reader in AutomateRss module 
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.50.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.49==
 ==== Release Mar 26, 2018====
 * fixed instagram feeds filter issue
