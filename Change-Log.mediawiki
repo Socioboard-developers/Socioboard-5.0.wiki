@@ -1,6 +1,14 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.52==
+==== Release August 13, 2018====
+* Bluesnap payment feature implemented
+* Payment through card and recurring payment feature implemented for signup
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.52.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.51==
 ==== Release July 27, 2018====
 * Free plan date issue fixed
@@ -10,6 +18,7 @@
 * Password validation issue fixed in signup page
 * Added terms ans conditions viewpage for project
 ==== Downloads====
+
 [https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.51.zip Source code (zip)]
 
 [[https://i.imgur.com/jvQfyeb.png]]
