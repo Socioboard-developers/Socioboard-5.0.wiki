@@ -1,6 +1,13 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.54==
+==== Release November 22, 2018====
+* Removed dependencies which has potential security vulnerabilities
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.54.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.53==
 ==== Release November 20, 2018====
 * Updated facebook api to v3.1
