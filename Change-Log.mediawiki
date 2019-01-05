@@ -1,6 +1,17 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.55==
+==== Release Jan 05, 2019====
+* Removed dependencies which has potential security vulnerabilities
+* Fixed Google Analytics Issues
+* Fixed Twitter Data Services issues and conversation details issues
+* Fixed Twitter Analytics Issues
+* Fixed Rss feed issues
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.55.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.54==
 ==== Release November 22, 2018====
 * Removed dependencies which has potential security vulnerabilities
