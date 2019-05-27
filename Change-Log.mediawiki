@@ -1,6 +1,14 @@
 =Socioboard=
 
 [[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.57==
+==== Release May 27, 2019====
+* Fixed Report related issues in facebook and twitter
+* Added amchart4 libraries to show the better UI in report sections
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.57.zip Source code (zip)]
+
+[[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.56==
 ==== Release May 20, 2019====
 * Removed Google plus feature due to API restricted
