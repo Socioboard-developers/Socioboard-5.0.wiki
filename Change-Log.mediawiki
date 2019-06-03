@@ -1,5 +1,13 @@
 =Socioboard=
 
+
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 3.0.57.1==
+==== Release June 03, 2019====
+* Added Payment recurring feature in paypal
+==== Downloads====
+[https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.57.1.zip Source code (zip)]
+
 [[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.57==
 ==== Release May 27, 2019====
