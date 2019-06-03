@@ -5,6 +5,7 @@
 ==== Release May 27, 2019====
 * Fixed Report related issues in facebook and twitter
 * Added amchart4 libraries to show the better UI in report sections
+* Added Payment recurring feature in paypal
 ==== Downloads====
 [https://github.com/socioboard/Socioboard-Core-3.0/archive/v3.0.57.zip Source code (zip)]
 
