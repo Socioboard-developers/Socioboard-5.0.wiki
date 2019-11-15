@@ -7,8 +7,30 @@
 * Improved scalability and optimized API functionality
 * Added Application Insights for better debugging
 ==== Downloads====
-[https://github.com/socioboard/Socioboard-4.0/archive/v4.0.0.zip Source code (zip)]
+[https://github.com/socioboard/Socioboard-4.0/archive/4.1.0.zip Source code (zip)]
 
+[[https://i.imgur.com/jvQfyeb.png]]
+==Socioboard 4.1.0==
+==== Release November 15, 2019====
+
+* Supports multiple social media
+* Added better and elaborated insights
+* Better debugging logs
+* Updated validations
+* Updated Facebook Scopes and Validation updated fro deleting main Account.
+* Added validation of page count due to change in scope while login through Facebook
+* Updated for Instagram business account adding config.
+* Updated Facebook Image post with Link
+* Modifications in Pinterest view feeds,team report and passwords(eye).
+* Updated Mail-sender to socioboard, updated Instagram business permissions.
+* Modified team reports issue. (Facebook and Instagram)
+* Updated reports Validations.
+* Updated Instagram business page adding Permissions.
+* Updated Accounts unlock validations.
+* Updated Schedule validations.
+* Updated View Icons in log-in , sign-up and in change-password places, Removed Icon in Main page.
+==== Downloads====
+[https://github.com/socioboard/Socioboard-4.0/archive/v4.0.0.zip Source code (zip)]
 
 [[https://i.imgur.com/jvQfyeb.png]]
 ==Socioboard 3.0.58==
